@@ -1,3 +1,15 @@
+<p align="center">
+  <a href="https://c2yz.com"><img src=".github/readme/hero.png" width="100%" alt="c2yz.com: plain HTML, CSS and a little JavaScript, no framework, no build step. The top of the page in its light and dark themes."></a>
+</p>
+
+<p align="center">
+  <a href="https://c2yz.com"><b>Visit the site</b></a> ·
+  <a href="#layout">Layout</a> ·
+  <a href="#run-it-locally">Run it locally</a> ·
+  <a href="#theme">Theme</a> ·
+  <a href="#deploy">Deploy</a>
+</p>
+
 # c2yz.com
 
 Source for [c2yz.com](https://c2yz.com), the personal site of Michał "Mike" Czyż.
